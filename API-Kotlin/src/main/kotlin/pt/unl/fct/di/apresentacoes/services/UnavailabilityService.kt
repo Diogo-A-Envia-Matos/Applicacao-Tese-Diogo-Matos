@@ -9,7 +9,7 @@ import pt.unl.fct.di.apresentacoes.api.dto.IgnoreOrNotIgnoreUnsuitabilityDTO
 import pt.unl.fct.di.apresentacoes.domain.UnavailabilityDAO
 import pt.unl.fct.di.apresentacoes.domain.AdditionalUnavailabilityDAO
 import pt.unl.fct.di.apresentacoes.domain.IgnoredUnsuitableDAO
-import pt.unl.fct.di.apresentacoes.presistence.*
+import pt.unl.fct.di.apresentacoes.persistence.*
 
 private const val UNAVAILABILITY_NOT_FOUND = "There is no unavailability with the id received."
 private const val COMPUTATION_IN_PROGRESS = "There is a computation in progress."

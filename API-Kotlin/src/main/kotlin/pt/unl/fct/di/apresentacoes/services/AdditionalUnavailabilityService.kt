@@ -9,7 +9,7 @@ import pt.unl.fct.di.apresentacoes.domain.UnavailabilityDAO
 import pt.unl.fct.di.apresentacoes.domain.SlotDAO
 import pt.unl.fct.di.apresentacoes.domain.AdditionalUnavailabilityDAO
 import pt.unl.fct.di.apresentacoes.domain.AdditionalPresentationUnavailabilityDAO
-import pt.unl.fct.di.apresentacoes.presistence.*
+import pt.unl.fct.di.apresentacoes.persistence.*
 
 private const val ADDITIONAL_UNAVAILABILITY_NOT_FOUND = "There is no additional unavailability with the id received."
 

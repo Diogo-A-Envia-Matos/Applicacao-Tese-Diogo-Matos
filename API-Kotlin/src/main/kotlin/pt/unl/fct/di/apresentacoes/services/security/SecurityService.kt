@@ -10,7 +10,7 @@ import pt.unl.fct.di.apresentacoes.api.dto.ChangeAdditionalUnavailabilitiesDTO
 import pt.unl.fct.di.apresentacoes.api.dto.AddOrDeleteGroupOfUnavailabilitiesDTO
 import pt.unl.fct.di.apresentacoes.api.dto.AddOrDeleteGroupOfPresentationUnavailabilitiesDTO
 import pt.unl.fct.di.apresentacoes.domain.UserRoles
-import pt.unl.fct.di.apresentacoes.presistence.*
+import pt.unl.fct.di.apresentacoes.persistence.*
 
 @Component("SecurityService")
 @Service

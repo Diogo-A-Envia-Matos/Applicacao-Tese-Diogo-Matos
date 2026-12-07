@@ -6,7 +6,7 @@ import org.springframework.transaction.annotation.Transactional
 import pt.unl.fct.di.apresentacoes.api.dto.SlotDTO
 import pt.unl.fct.di.apresentacoes.api.dto.SlotsDataDTO
 import pt.unl.fct.di.apresentacoes.domain.SlotDAO
-import pt.unl.fct.di.apresentacoes.presistence.*
+import pt.unl.fct.di.apresentacoes.persistence.*
 import java.time.LocalDate
 import java.time.LocalTime
 

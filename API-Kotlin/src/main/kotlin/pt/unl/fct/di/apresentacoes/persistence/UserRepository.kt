@@ -1,4 +1,4 @@
-package pt.unl.fct.di.apresentacoes.presistence
+package pt.unl.fct.di.apresentacoes.persistence
 
 import org.springframework.data.repository.CrudRepository
 import pt.unl.fct.di.apresentacoes.domain.UserDAO

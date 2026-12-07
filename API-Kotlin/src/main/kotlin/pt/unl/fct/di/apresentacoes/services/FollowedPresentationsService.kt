@@ -4,9 +4,9 @@ import org.springframework.stereotype.Service
 import org.springframework.transaction.annotation.Transactional
 import pt.unl.fct.di.apresentacoes.api.dto.FollowedPresentationsDTO
 import pt.unl.fct.di.apresentacoes.domain.FollowedPresentationsDAO
-import pt.unl.fct.di.apresentacoes.presistence.FollowedPresentationsRepository
-import pt.unl.fct.di.apresentacoes.presistence.PresentationRepository
-import pt.unl.fct.di.apresentacoes.presistence.UserRepository
+import pt.unl.fct.di.apresentacoes.persistence.FollowedPresentationsRepository
+import pt.unl.fct.di.apresentacoes.persistence.PresentationRepository
+import pt.unl.fct.di.apresentacoes.persistence.UserRepository
 
 private const val FOLLOWED_PRESENTATIONS_NOT_FOUND = "There is no followedPresentations with the id received."
 private const val DEFAULT_NR_FOLLOWED_PRESENTATIONS = 2

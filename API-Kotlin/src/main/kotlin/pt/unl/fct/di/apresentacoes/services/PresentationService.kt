@@ -11,7 +11,7 @@ import pt.unl.fct.di.apresentacoes.domain.PresentationUnavailabilityDAO
 import pt.unl.fct.di.apresentacoes.domain.AdditionalPresentationUnavailabilityDAO
 import pt.unl.fct.di.apresentacoes.domain.IgnoredPresentationUnsuitableDAO
 import pt.unl.fct.di.apresentacoes.api.exceptions.PresentationUnprocessable
-import pt.unl.fct.di.apresentacoes.presistence.*
+import pt.unl.fct.di.apresentacoes.persistence.*
 
 private const val THERE_ARE_PRESENTATIONS = "There are presentations in the table. This operation is made to add the initial presentations."
 private const val PRESENTATION_NOT_FOUND = "This presentations does not exist."

@@ -26,7 +26,7 @@ import org.springframework.security.web.util.matcher.DispatcherTypeRequestMatche
 import org.springframework.web.cors.CorsConfiguration
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource
 import org.springframework.web.filter.CorsFilter
-import pt.unl.fct.di.apresentacoes.presistence.UserRepository
+import pt.unl.fct.di.apresentacoes.persistence.UserRepository
 import pt.unl.fct.di.apresentacoes.services.UserService
 
 @Configuration

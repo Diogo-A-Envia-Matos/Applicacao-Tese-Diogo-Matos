@@ -4,7 +4,7 @@ package pt.unl.fct.di.apresentacoes.services
 import org.springframework.stereotype.Service
 import org.springframework.transaction.annotation.Transactional
 import pt.unl.fct.di.apresentacoes.domain.StopChangesDAO
-import pt.unl.fct.di.apresentacoes.presistence.*
+import pt.unl.fct.di.apresentacoes.persistence.*
 import java.time.LocalDate
 import java.time.LocalTime
 

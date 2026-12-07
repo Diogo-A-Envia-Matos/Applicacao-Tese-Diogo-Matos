@@ -6,10 +6,10 @@ import pt.unl.fct.di.apresentacoes.api.dto.RoomDTO
 import pt.unl.fct.di.apresentacoes.domain.RoomDAO
 import pt.unl.fct.di.apresentacoes.domain.SlotDAO
 import pt.unl.fct.di.apresentacoes.domain.RoomUnavailabilityDAO
-import pt.unl.fct.di.apresentacoes.presistence.PresentationRepository
-import pt.unl.fct.di.apresentacoes.presistence.RoomRepository
-import pt.unl.fct.di.apresentacoes.presistence.SlotRepository
-import pt.unl.fct.di.apresentacoes.presistence.RoomUnavailabilityRepository
+import pt.unl.fct.di.apresentacoes.persistence.PresentationRepository
+import pt.unl.fct.di.apresentacoes.persistence.RoomRepository
+import pt.unl.fct.di.apresentacoes.persistence.SlotRepository
+import pt.unl.fct.di.apresentacoes.persistence.RoomUnavailabilityRepository
 
 private const val THERE_ARE_ROOMS = "There are rooms in the table. This operation is made to add the initial rooms."
 private const val ROOM_EXISTS = "This room already exists."

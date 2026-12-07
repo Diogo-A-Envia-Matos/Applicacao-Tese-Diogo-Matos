@@ -10,12 +10,12 @@ import pt.unl.fct.di.apresentacoes.api.dto.IgnoreOrNotIgnorePresentationUnsuitab
 import pt.unl.fct.di.apresentacoes.domain.PresentationUnavailabilityDAO
 import pt.unl.fct.di.apresentacoes.domain.AdditionalPresentationUnavailabilityDAO
 import pt.unl.fct.di.apresentacoes.domain.IgnoredPresentationUnsuitableDAO
-import pt.unl.fct.di.apresentacoes.presistence.PresentationRepository
-import pt.unl.fct.di.apresentacoes.presistence.PresentationUnavailabilityRepository
-import pt.unl.fct.di.apresentacoes.presistence.AdditionalPresentationUnavailabilityRepository
-import pt.unl.fct.di.apresentacoes.presistence.IgnoredPresentationUnsuitableRepository
-import pt.unl.fct.di.apresentacoes.presistence.SlotRepository
-import pt.unl.fct.di.apresentacoes.presistence.UserRepository
+import pt.unl.fct.di.apresentacoes.persistence.PresentationRepository
+import pt.unl.fct.di.apresentacoes.persistence.PresentationUnavailabilityRepository
+import pt.unl.fct.di.apresentacoes.persistence.AdditionalPresentationUnavailabilityRepository
+import pt.unl.fct.di.apresentacoes.persistence.IgnoredPresentationUnsuitableRepository
+import pt.unl.fct.di.apresentacoes.persistence.SlotRepository
+import pt.unl.fct.di.apresentacoes.persistence.UserRepository
 
 private const val PRESENTATION_UNAVAILABILITY_NOT_FOUND = "There is no presentationUnavailability with the id received."
 private const val COMPUTATION_IN_PROGRESS = "There is a computation in progress."

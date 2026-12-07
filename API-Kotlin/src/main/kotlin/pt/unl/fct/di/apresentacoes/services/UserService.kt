@@ -17,12 +17,12 @@ import pt.unl.fct.di.apresentacoes.domain.IgnoredUnsuitableDAO
 import pt.unl.fct.di.apresentacoes.domain.UserDAO
 import pt.unl.fct.di.apresentacoes.domain.UserIdentityDAO
 import pt.unl.fct.di.apresentacoes.domain.UserRoles
-import pt.unl.fct.di.apresentacoes.presistence.PresentationRepository
-import pt.unl.fct.di.apresentacoes.presistence.UnavailabilityRepository
-import pt.unl.fct.di.apresentacoes.presistence.UserIdentityRepository
-import pt.unl.fct.di.apresentacoes.presistence.AdditionalUnavailabilityRepository
-import pt.unl.fct.di.apresentacoes.presistence.IgnoredUnsuitableRepository
-import pt.unl.fct.di.apresentacoes.presistence.UserRepository
+import pt.unl.fct.di.apresentacoes.persistence.PresentationRepository
+import pt.unl.fct.di.apresentacoes.persistence.UnavailabilityRepository
+import pt.unl.fct.di.apresentacoes.persistence.UserIdentityRepository
+import pt.unl.fct.di.apresentacoes.persistence.AdditionalUnavailabilityRepository
+import pt.unl.fct.di.apresentacoes.persistence.IgnoredUnsuitableRepository
+import pt.unl.fct.di.apresentacoes.persistence.UserRepository
 import pt.unl.fct.di.apresentacoes.services.mail.MailService
 import pt.unl.fct.di.apresentacoes.services.passwordGeneration.PasswordGenerationService
 

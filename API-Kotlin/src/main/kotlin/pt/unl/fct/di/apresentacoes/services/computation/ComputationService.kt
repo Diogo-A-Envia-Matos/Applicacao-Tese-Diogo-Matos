@@ -6,7 +6,7 @@ import org.springframework.transaction.annotation.Transactional
 import org.springframework.web.multipart.MultipartFile
 import pt.unl.fct.di.apresentacoes.api.dto.ComputationDTO
 import pt.unl.fct.di.apresentacoes.domain.ComputationDAO
-import pt.unl.fct.di.apresentacoes.presistence.*
+import pt.unl.fct.di.apresentacoes.persistence.*
 
 private const val THERE_IS_A_COMPUTATION_STATE = "There is a computation state in the table. This operation is made to add the initial computation state."
 

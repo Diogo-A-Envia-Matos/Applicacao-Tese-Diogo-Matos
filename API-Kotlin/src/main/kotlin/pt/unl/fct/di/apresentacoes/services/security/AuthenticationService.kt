@@ -14,8 +14,8 @@ import pt.unl.fct.di.apresentacoes.api.dto.CreateIdentityDTO
 import pt.unl.fct.di.apresentacoes.api.dto.GetIdentityDTO
 import pt.unl.fct.di.apresentacoes.domain.UserDAO
 import pt.unl.fct.di.apresentacoes.domain.UserIdentityDAO
-import pt.unl.fct.di.apresentacoes.presistence.UserRepository
-import pt.unl.fct.di.apresentacoes.presistence.UserIdentityRepository
+import pt.unl.fct.di.apresentacoes.persistence.UserRepository
+import pt.unl.fct.di.apresentacoes.persistence.UserIdentityRepository
 import pt.unl.fct.di.apresentacoes.security.JwtProperties
 import pt.unl.fct.di.apresentacoes.services.UserService
 import pt.unl.fct.di.apresentacoes.services.UserNotFound
